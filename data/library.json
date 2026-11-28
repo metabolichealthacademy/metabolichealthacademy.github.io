@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-09-04",
+  "updated": "2026-11-28",
   "resources": [
     {
       "id": "mha-001",
@@ -268,22 +268,29 @@
     },
     {
       "id": "mha-161",
-      "title": "Understanding MASLD",
-      "summary": "How metabolic dysfunction and liver fat relate to inflammation, fibrosis risk, and clinical evaluation.",
+      "title": "MASLD Basics — Free Guide",
+      "summary": "A free 4-page guide to MASLD (fatty liver disease): what it is, MASLD vs MASH, fibrosis stages F0–F4, how it's checked (including FibroScan and FIB-4), and what helps. Educational only — not medical advice.",
       "topic": "MASLD",
       "audiences": [
         "Public",
         "Student"
       ],
-      "type": "Article",
-      "status": "coming-soon",
-      "href": null,
-      "published": null,
-      "reviewed": null,
+      "type": "PDF",
+      "status": "available",
+      "href": "https://drive.google.com/uc?id=1UhUmBPXDn8zQLN2PCmvwcCFe_bBZV27q&export=download",
+      "published": "2026-11-28",
+      "reviewed": "2026-11-28",
       "keywords": [
         "fatty liver",
         "liver",
-        "fibrosis"
+        "fibrosis",
+        "MASLD",
+        "MASH",
+        "NAFLD",
+        "FibroScan",
+        "FIB-4",
+        "download",
+        "free guide"
       ]
     },
     {
