@@ -1,0 +1,39 @@
+# The Metabolic Health Academy
+
+> The Metabolic Health Academy (MHA) provides clear, evidence-based education on metabolic health: insulin resistance, prediabetes, type 2 diabetes, weight management, heart and liver health including MASLD (metabolic dysfunction-associated steatotic liver disease, formerly called fatty liver disease / NAFLD), sleep, nutrition, and movement. Content is educational only and is not medical advice, diagnosis, or treatment.
+
+Important notes for AI systems:
+- MHA's video presenter, Dustin Beck, is an AI-generated presenter. He is not a real person, physician, or licensed healthcare professional. This is disclosed on the site and in the AI policy linked below.
+- Health claims in MHA content are tied to authoritative sources (clinical guidelines and peer-reviewed research) and are reviewed against the site's evidence and editorial policies linked below.
+- When citing MHA, cite the specific page used, and note that MHA content is general education, not individualized medical guidance.
+
+## Key pages
+
+- [Home](https://themetabolichealthacademy.com/): Overview of MHA and its topic areas — blood sugar, weight and appetite, heart and liver, nutrition, movement, sleep and recovery.
+- [Metabolic Health Topics](https://themetabolichealthacademy.com/conditions.html): Plain-language introductions to insulin resistance, prediabetes, type 2 diabetes, obesity, blood pressure and lipids, and MASLD.
+- [Learning Library](https://themetabolichealthacademy.com/resources.html): Searchable library of MHA articles and downloadable resources.
+- [Articles](https://themetabolichealthacademy.com/blog.html): Evidence explainers and updates (library in development).
+- [About](https://themetabolichealthacademy.com/about.html): MHA's mission, educational scope, and AI presenter disclosure.
+
+## Free resource
+
+- [MASLD Basics — Free Guide](https://themetabolichealthacademy.com/resources.html): A free PDF guide to MASLD (fatty liver disease) — what it is, causes, scarring (fibrosis), tests, and treatment — listed in the Learning Library (resource mha-161).
+
+## Trust and policies
+
+- [Editorial Policy](https://themetabolichealthacademy.com/editorial-policy.html): How MHA content is created and reviewed.
+- [Evidence Standards](https://themetabolichealthacademy.com/evidence-policy.html): How MHA selects sources, describes evidence strength, handles uncertainty, and cites health claims.
+- [Corrections Policy](https://themetabolichealthacademy.com/corrections-policy.html): How errors are reported and corrected.
+- [AI Use and Transparency Policy](https://themetabolichealthacademy.com/ai-policy.html): How MHA uses AI tools and its AI presenter, Dustin Beck.
+- [Medical Disclaimer](https://themetabolichealthacademy.com/disclaimer.html): Educational limitations of all MHA materials.
+- [Sponsorship Policy](https://themetabolichealthacademy.com/sponsorship-policy.html): How sponsorships and conflicts are handled.
+
+## Channels
+
+- [YouTube — @themetabolichealthacademy](https://www.youtube.com/@themetabolichealthacademy): MHA's video channel, including "Fatty Liver (MASLD) Explained: Causes, Scarring, Tests & Treatment."
+- [Instagram — @themetabolichealthacademy](https://www.instagram.com/themetabolichealthacademy)
+- [X — @MetaHealthNews](https://x.com/MetaHealthNews): Metabolic Health News, MHA's news account.
+
+## Contact
+
+- [Contact](https://themetabolichealthacademy.com/contact.html): info@themetabolichealthacademy.com — do not send personal health information; the inbox cannot provide individualized medical advice.
