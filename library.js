@@ -13,6 +13,8 @@
   const error = document.querySelector("#library-error");
   const clear = document.querySelector("#clear-filters");
   let resources = [];
+  // Draft-only review mode; normal library retains existing availability.
+  const reviewPreview = new URLSearchParams(window.location.search).get("review") === "v2";
 
   const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, char => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
@@ -37,11 +39,12 @@
 
     grid.innerHTML = visible.map(item => {
       const available = item.status === "available";
-      const action = available && item.href
+      const preview = reviewPreview && !available && typeof item.preview_href === "string" && /^mha-v2-(metabolic|cardiometabolic|wellbeing)\.html#mha-\d{3}$/.test(item.preview_href);
+      const action = preview ? `<a class="resource-action" href="${escapeHTML(item.preview_href)}">Review draft →</a>` : available && item.href
         ? `<a class="resource-action" href="${escapeHTML(item.href)}">${item.type === "PDF" ? "Download PDF" : "Open resource"}<span aria-hidden="true"> →</span></a>`
         : '<span class="resource-action resource-action-disabled" aria-disabled="true">In development</span>';
       return `<article class="resource-card">
-        <div class="resource-card-top"><span class="status ${available ? "status-available" : "status-coming"}">${available ? "Available" : "Coming soon"}</span><span class="resource-type">${escapeHTML(item.type)}</span></div>
+        <div class="resource-card-top"><span class="status ${available ? "status-available" : "status-coming"}">${preview ? "Review copy" : available ? "Available" : "Coming soon"}</span><span class="resource-type">${escapeHTML(item.type)}</span></div>
         <h2>${escapeHTML(item.title)}</h2>
         <p>${escapeHTML(item.summary)}</p>
         <dl class="resource-meta"><div><dt>Topic</dt><dd>${escapeHTML(item.topic)}</dd></div><div><dt>Audience</dt><dd>${item.audiences.map(escapeHTML).join(", ")}</dd></div><div><dt>Reviewed</dt><dd>${escapeHTML(item.reviewed || "Pending")}</dd></div></dl>
