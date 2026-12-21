@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-20",
   "resources": [
     {
       "id": "mha-001",
@@ -69,7 +69,7 @@
     {
       "id": "mha-101",
       "title": "What Is Metabolic Health?",
-      "summary": "A plain-language introduction to metabolic health, major markers, and why the concept matters.",
+      "summary": "Understand how your body handles energy and why several health measures matter together.",
       "topic": "Metabolic health",
       "audiences": [
         "Public",
@@ -84,12 +84,14 @@
         "start here",
         "markers",
         "metabolic syndrome"
-      ]
+      ],
+      "preview_href": "mha-v2-metabolic.html#mha-101",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-102",
       "title": "What Is Metabolic Health? — Printable Guide",
-      "summary": "A concise, printable patient handout summarizing foundational metabolic health concepts.",
+      "summary": "Bring this worksheet to your next visit.",
       "topic": "Metabolic health",
       "audiences": [
         "Public"
@@ -103,12 +105,14 @@
         "handout",
         "download",
         "printable"
-      ]
+      ],
+      "preview_href": "mha-v2-metabolic.html#mha-102",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-103",
       "title": "Metabolic Health Evidence Brief",
-      "summary": "An advanced overview of definitions, evidence limitations, and implications for education and clinical discussion.",
+      "summary": "Definitions, risk assessment, evidence strength, and limitations for clinicians and learners.",
       "topic": "Metabolic health",
       "audiences": [
         "Clinician",
@@ -123,12 +127,14 @@
         "advanced",
         "definitions",
         "evidence"
-      ]
+      ],
+      "preview_href": "mha-v2-metabolic.html#mha-103",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-111",
       "title": "Understanding Insulin Resistance",
-      "summary": "How insulin resistance develops, what it does and does not mean, and how clinicians assess related risk.",
+      "summary": "Learn how insulin works in muscle, liver and fat tissue.",
       "topic": "Insulin resistance",
       "audiences": [
         "Public",
@@ -143,12 +149,14 @@
         "insulin",
         "glucose",
         "risk"
-      ]
+      ],
+      "preview_href": "mha-v2-metabolic.html#mha-111",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-112",
       "title": "Insulin Resistance Explained",
-      "summary": "A 6–10 minute educational video presented by Dustin Beck with clear AI-presenter disclosure.",
+      "summary": "A 6–10 minute Dustin Beck educational video; revised physiology and screening.",
       "topic": "Insulin resistance",
       "audiences": [
         "Public"
@@ -162,12 +170,13 @@
         "Dustin Beck",
         "video",
         "basics"
-      ]
+      ],
+      "review_state": "production-script-ready-video-pending"
     },
     {
       "id": "mha-121",
       "title": "Prediabetes: What the Diagnosis Means",
-      "summary": "A balanced introduction to diagnostic ranges, risk, uncertainty, and evidence-informed next conversations.",
+      "summary": "Learn what the different tests mean and why follow-up matters.",
       "topic": "Prediabetes",
       "audiences": [
         "Public",
@@ -182,12 +191,14 @@
         "A1c",
         "glucose",
         "screening"
-      ]
+      ],
+      "preview_href": "mha-v2-metabolic.html#mha-121",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-122",
       "title": "Prediabetes Questions for Your Visit",
-      "summary": "A printable question guide for discussing results, risk factors, and follow-up with a qualified clinician.",
+      "summary": "A worksheet to discuss glucose results and future risk.",
       "topic": "Prediabetes",
       "audiences": [
         "Public"
@@ -201,12 +212,14 @@
         "questions",
         "appointment",
         "handout"
-      ]
+      ],
+      "preview_href": "mha-v2-metabolic.html#mha-122",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-131",
       "title": "Type 2 Diabetes Foundations",
-      "summary": "An educational overview of glucose regulation, monitoring, complications, and treatment categories.",
+      "summary": "A whole-person guide to blood sugar, organ protection and support.",
       "topic": "Type 2 diabetes",
       "audiences": [
         "Public",
@@ -221,12 +234,14 @@
         "diabetes",
         "blood sugar",
         "monitoring"
-      ]
+      ],
+      "preview_href": "mha-v2-metabolic.html#mha-131",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-141",
       "title": "Obesity as a Chronic Disease",
-      "summary": "A stigma-aware explanation of obesity biology, environment, complications, and evidence-based care.",
+      "summary": "Understand the biology of obesity and why care should focus on health and function.",
       "topic": "Obesity",
       "audiences": [
         "Public",
@@ -242,12 +257,14 @@
         "weight",
         "appetite",
         "chronic disease"
-      ]
+      ],
+      "preview_href": "mha-v2-cardiometabolic.html#mha-141",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-151",
       "title": "GLP-1/GIP Medications: Educational Overview",
-      "summary": "A referenced overview of approved uses, expected benefits, common adverse effects, limitations, and safety boundaries.",
+      "summary": "Product-specific uses, evidence and safety boundaries; not a prescribing guide.",
       "topic": "GLP-1/GIP",
       "audiences": [
         "Public",
@@ -264,7 +281,9 @@
         "obesity",
         "diabetes",
         "safety"
-      ]
+      ],
+      "preview_href": "mha-v2-cardiometabolic.html#mha-151",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-161",
@@ -296,7 +315,7 @@
     {
       "id": "mha-171",
       "title": "Blood Pressure and Metabolic Health",
-      "summary": "Why blood pressure matters, how measurements are interpreted, and the role of longitudinal follow-up.",
+      "summary": "Understand blood pressure categories, home checks and urgent warning signs.",
       "topic": "Hypertension",
       "audiences": [
         "Public",
@@ -311,12 +330,14 @@
         "blood pressure",
         "heart",
         "risk"
-      ]
+      ],
+      "preview_href": "mha-v2-cardiometabolic.html#mha-171",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-181",
       "title": "Cholesterol and Cardiovascular Risk",
-      "summary": "A practical explanation of lipids, risk assessment, and why a single laboratory value is not the whole story.",
+      "summary": "Learn about blood fats, inherited risk and the 2026 cholesterol guideline.",
       "topic": "Cardiovascular health",
       "audiences": [
         "Public",
@@ -331,12 +352,14 @@
         "cholesterol",
         "lipids",
         "heart"
-      ]
+      ],
+      "preview_href": "mha-v2-cardiometabolic.html#mha-181",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-191",
       "title": "Sleep Apnea and Metabolic Health",
-      "summary": "How disrupted breathing during sleep can relate to daytime symptoms, blood pressure, and metabolic risk.",
+      "summary": "Learn why breathing during sleep matters and when a sleep study may help.",
       "topic": "Sleep apnea",
       "audiences": [
         "Public",
@@ -351,12 +374,14 @@
         "sleep",
         "OSA",
         "breathing"
-      ]
+      ],
+      "preview_href": "mha-v2-cardiometabolic.html#mha-191",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-201",
       "title": "Nutrition Patterns: Evidence Before Hype",
-      "summary": "A framework for evaluating eating patterns without rigid rules, miracle claims, or one-size-fits-all advice.",
+      "summary": "Compare pattern-level evidence, uncertainty and realistic food choices.",
       "topic": "Nutrition",
       "audiences": [
         "Public",
@@ -372,12 +397,14 @@
         "food",
         "diet",
         "patterns"
-      ]
+      ],
+      "preview_href": "mha-v2-wellbeing.html#mha-201",
+      "review_state": "pending-medical-review"
     },
     {
       "id": "mha-211",
       "title": "Movement, Strength, and Metabolic Health",
-      "summary": "An introduction to aerobic activity, resistance training, mobility, and sustainable daily movement.",
+      "summary": "A full revised movement video with exercise safety, ADA 2027 and older-adult balance.",
       "topic": "Exercise",
       "audiences": [
         "Public",
@@ -392,7 +419,94 @@
         "activity",
         "strength",
         "muscle"
-      ]
+      ],
+      "review_state": "production-script-ready-video-pending"
+    },
+    {
+      "id": "mha-231",
+      "title": "PMOS (Formerly PCOS) and Metabolic Health",
+      "summary": "Understand the updated name and the lifelong hormonal and metabolic connections.",
+      "topic": "Women’s health",
+      "audiences": [
+        "Public",
+        "Student"
+      ],
+      "type": "Article",
+      "status": "coming-soon",
+      "href": null,
+      "published": null,
+      "reviewed": null,
+      "keywords": [
+        "PCOS",
+        "PMOS",
+        "polyendocrine metabolic ovarian syndrome",
+        "women's health",
+        "insulin resistance"
+      ],
+      "preview_href": "mha-v2-wellbeing.html#mha-231",
+      "review_state": "pending-medical-review"
+    },
+    {
+      "id": "mha-232",
+      "title": "Cardiovascular Health After Menopause",
+      "summary": "Why midlife is an important opportunity for heart health.",
+      "topic": "Women’s health",
+      "audiences": [
+        "Public",
+        "Student"
+      ],
+      "type": "Article",
+      "status": "coming-soon",
+      "href": null,
+      "published": null,
+      "reviewed": null,
+      "keywords": [
+        "menopause",
+        "heart health",
+        "women's health"
+      ],
+      "preview_href": "mha-v2-wellbeing.html#mha-232",
+      "review_state": "pending-medical-review"
+    },
+    {
+      "id": "mha-233",
+      "title": "Metabolic Health Across the Lifespan",
+      "summary": "Build cardiovascular health and preserve strength at every stage of life.",
+      "topic": "Healthy aging",
+      "audiences": [
+        "Public",
+        "Student"
+      ],
+      "type": "Article",
+      "status": "coming-soon",
+      "href": null,
+      "published": null,
+      "reviewed": null,
+      "keywords": [
+        "lifespan",
+        "aging",
+        "strength",
+        "prevention"
+      ],
+      "preview_href": "mha-v2-wellbeing.html#mha-233",
+      "review_state": "pending-medical-review"
+    },
+    {
+      "id": "mha-202",
+      "title": "Nutrition and Metabolic Health: Evidence Before Hype",
+      "summary": "A full nutrition education video covering food quality, practical patterns and evidence literacy.",
+      "topic": "Nutrition",
+      "audiences": [
+        "Public",
+        "Student"
+      ],
+      "type": "Video",
+      "status": "coming-soon",
+      "href": null,
+      "published": null,
+      "reviewed": null,
+      "keywords": [],
+      "review_state": "production-script-ready-video-pending"
     }
   ]
 }
