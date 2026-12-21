@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-21",
   "resources": [
     {
       "id": "mha-001",
@@ -264,6 +264,35 @@
         "obesity",
         "diabetes",
         "safety"
+      ]
+    },
+    {
+      "id": "mha-152",
+      "title": "Retatrutide Guide — Free PDF",
+      "summary": "A free 13-page plain-language, physician-reviewed guide to retatrutide: how it differs from semaglutide and tirzepatide, study findings, side effects, FDA status, and remaining unknowns. Education only — not medical advice. No email required.",
+      "topic": "GLP-1/GIP",
+      "audiences": [
+        "Public",
+        "Student"
+      ],
+      "type": "PDF",
+      "status": "available",
+      "href": "retatrutide-guide/",
+      "published": "2026-12-21",
+      "reviewed": "2026-12-15",
+      "keywords": [
+        "retatrutide",
+        "GLP-1",
+        "GIP",
+        "glucagon",
+        "semaglutide",
+        "tirzepatide",
+        "Wegovy",
+        "Zepbound",
+        "weight",
+        "obesity",
+        "download",
+        "free guide"
       ]
     },
     {

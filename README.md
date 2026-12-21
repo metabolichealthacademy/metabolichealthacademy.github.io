@@ -28,6 +28,8 @@ node scripts/validate-site.mjs
 
 Open `http://localhost:8000/resources.html`. The library must be served over HTTP because it fetches JSON.
 
+The free Retatrutide Guide download page is at `http://localhost:8000/retatrutide-guide/`. The PDF is served from `downloads/MHA_Retatrutide_Guide_Dec2026.pdf` and does not require email signup.
+
 ## Safety
 
 Do not commit API keys, credentials, protected health information, or private medical records. Any future API or AI service must keep credentials server-side.
