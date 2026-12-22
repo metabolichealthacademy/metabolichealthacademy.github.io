@@ -12,8 +12,9 @@
       nav.classList.remove("is-open");
     }));
   }
-  const current = location.pathname.split("/").pop() || "index.html";
+  const currentFile = location.pathname.split("/").filter(Boolean).pop() || "index.html";
   document.querySelectorAll("#primary-nav a").forEach(link => {
-    if (link.getAttribute("href") === current) link.setAttribute("aria-current", "page");
+    const href = (link.getAttribute("href") || "").split("/").filter(Boolean).pop();
+    if (href === currentFile) link.setAttribute("aria-current", "page");
   });
 })();
