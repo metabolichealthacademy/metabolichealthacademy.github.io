@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Point the Retatrutide Guide optional email signup to the live Kit profile page and remove the unpublished Kit form embed that returned 404
+
 ### Added
 - Free Retatrutide Guide download page at `/retatrutide-guide/` with optional Kit email signup and a no-email PDF download
 - Repository documentation improvements

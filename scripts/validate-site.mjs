@@ -41,10 +41,10 @@ if(existsSync(guidePath)){
     "no ties to Eli Lilly or Novo Nordisk",
     "never sold or shared",
     "Unsubscribe anytime",
-    'data-uid="a578d36856"',
-    "https://metabolic-health-academy.kit.com/a578d36856/index.js",
+    "https://metabolic-health-academy.kit.com/profile",
     "downloads/MHA_Retatrutide_Guide_Dec2026.pdf"
   ]) if(!guide.toLowerCase().includes(phrase.toLowerCase()) && !guide.includes(phrase)) errors.push(`retatrutide-guide/index.html: missing required phrase ${phrase}`);
+  if (guide.includes("a578d36856")) errors.push("retatrutide-guide/index.html: unpublished Kit form a578d36856 must not be referenced");
   if (/Dr\.\s+[A-Z][a-z]+/.test(guide)) errors.push("retatrutide-guide/index.html: must not name a physician");
 }
 const libraryPath=join(root,"data/library.json");
