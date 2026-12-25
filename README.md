@@ -28,6 +28,8 @@ node scripts/validate-site.mjs
 
 Open `http://localhost:8000/resources.html`. The library must be served over HTTP because it fetches JSON.
 
+The free Know Your Numbers guide and tracker download page is at `http://localhost:8000/know-your-numbers/`. The PDF is served from `downloads/MHA_Know_Your_Numbers_Guide_Tracker_Dec2026.pdf` and does not require email signup.
+
 The free Retatrutide Guide download page is at `http://localhost:8000/retatrutide-guide/`. The PDF is served from `downloads/MHA_Retatrutide_Guide_Dec2026.pdf` and does not require email signup.
 
 ## Safety

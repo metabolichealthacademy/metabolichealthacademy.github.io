@@ -17,6 +17,7 @@ Important notes for AI systems:
 
 ## Free resources
 
+- [Know Your Numbers](https://themetabolichealthacademy.com/know-your-numbers/): A free 13-page, plain-language, physician-reviewed educational guide and printable blood test tracker covering A1c, fasting glucose, cholesterol, ApoB, Lp(a), blood pressure, liver/MASLD, kidney eGFR/uACR, waist, and BMI screening context. The PDF can be downloaded with no email required. Education only; not medical advice.
 - [Retatrutide Guide](https://themetabolichealthacademy.com/retatrutide-guide/): A free 13-page, plain-language, physician-reviewed educational guide to retatrutide. The PDF can be downloaded with no email required. Retatrutide is investigational and not FDA-approved. Education only; not medical advice.
 - [MASLD Basics — Free Guide](https://themetabolichealthacademy.com/resources.html): A free PDF guide to MASLD (fatty liver disease) — what it is, causes, scarring (fibrosis), tests, and treatment — listed in the Learning Library (resource mha-161).
 
