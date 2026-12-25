@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 
 const root = resolve(import.meta.dirname, "..");
-const pages = ["index.html","about.html","conditions.html","blog.html","resources.html","contact.html","privacy.html","terms.html","disclaimer.html","ai-disclaimer.html","editorial-policy.html","evidence-policy.html","corrections-policy.html","ai-policy.html","sponsorship-policy.html","404.html","retatrutide-guide/index.html"];
+const pages = ["index.html","about.html","conditions.html","blog.html","resources.html","contact.html","privacy.html","terms.html","disclaimer.html","ai-disclaimer.html","editorial-policy.html","evidence-policy.html","corrections-policy.html","ai-policy.html","sponsorship-policy.html","404.html","retatrutide-guide/index.html","know-your-numbers/index.html"];
 const expectedNav = ["index.html","conditions.html","resources.html","blog.html","about.html"];
 const trustLinks = ["editorial-policy.html","evidence-policy.html","corrections-policy.html","ai-policy.html","sponsorship-policy.html"];
 const errors = [];
@@ -27,7 +27,7 @@ for (const page of pages) {
 }
 function walk(dir){for(const name of readdirSync(dir)){if(name===".git")continue;const path=join(dir,name);if(statSync(path).isDirectory())walk(path);else if(name.toLowerCase().endsWith(".zip"))errors.push(`public ZIP must be removed: ${path.slice(root.length+1)}`);}} walk(root);
 const cname=join(root,"CNAME"); if(!existsSync(cname)||readFileSync(cname,"utf8").trim()!=="themetabolichealthacademy.com") errors.push("CNAME is missing or changed");
-for(const required of ["style.css","site.js","library.js","data/library.json","robots.txt","sitemap.xml","downloads/MHA_Retatrutide_Guide_Dec2026.pdf"]) if(!existsSync(join(root,required))) errors.push(`${required}: missing file`);
+for(const required of ["style.css","site.js","library.js","data/library.json","robots.txt","sitemap.xml","downloads/MHA_Retatrutide_Guide_Dec2026.pdf","downloads/MHA_Know_Your_Numbers_Guide_Tracker_Dec2026.pdf"]) if(!existsSync(join(root,required))) errors.push(`${required}: missing file`);
 const guidePath=join(root,"retatrutide-guide/index.html");
 if(existsSync(guidePath)){
   const guide=readFileSync(guidePath,"utf8");
@@ -46,6 +46,26 @@ if(existsSync(guidePath)){
   ]) if(!guide.toLowerCase().includes(phrase.toLowerCase()) && !guide.includes(phrase)) errors.push(`retatrutide-guide/index.html: missing required phrase ${phrase}`);
   if (guide.includes("a578d36856")) errors.push("retatrutide-guide/index.html: unpublished Kit form a578d36856 must not be referenced");
   if (/Dr\.\s+[A-Z][a-z]+/.test(guide)) errors.push("retatrutide-guide/index.html: must not name a physician");
+}
+const numbersGuidePath=join(root,"know-your-numbers/index.html");
+if(existsSync(numbersGuidePath)){
+  const guide=readFileSync(numbersGuidePath,"utf8");
+  for (const phrase of [
+    "Download the Free PDF (No Email Needed)",
+    "education only",
+    "not medical advice",
+    "doctor-patient relationship",
+    "never sold or shared",
+    "Unsubscribe anytime",
+    "Open optional email signup",
+    "Physician-reviewed education",
+    "Dustin Beck",
+    "AI-generated educational presenter",
+    "https://metabolic-health-academy.kit.com/profile",
+    "downloads/MHA_Know_Your_Numbers_Guide_Tracker_Dec2026.pdf"
+  ]) if(!guide.toLowerCase().includes(phrase.toLowerCase()) && !guide.includes(phrase)) errors.push(`know-your-numbers/index.html: missing required phrase ${phrase}`);
+  if (guide.includes("a578d36856")) errors.push("know-your-numbers/index.html: unpublished Kit form a578d36856 must not be referenced");
+  if (/Dr\.\s+[A-Z][a-z]+/.test(guide)) errors.push("know-your-numbers/index.html: must not name a physician");
 }
 const libraryPath=join(root,"data/library.json");
 if(existsSync(libraryPath)){

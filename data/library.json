@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-25",
   "resources": [
     {
       "id": "mha-001",
@@ -123,6 +123,38 @@
         "advanced",
         "definitions",
         "evidence"
+      ]
+    },
+    {
+      "id": "mha-104",
+      "title": "Know Your Numbers — Free Guide & Tracker",
+      "summary": "A free 13-page plain-language, physician-reviewed guide and printable blood test tracker: A1c, fasting glucose, cholesterol, ApoB, Lp(a), blood pressure and home measurement, liver/MASLD, kidney eGFR/uACR, waist and Asian/Filipino BMI screening context, a 4-page multi-visit tracker, and a doctor visit prep checklist. Education only — not medical advice. No email required.",
+      "topic": "Metabolic health",
+      "audiences": [
+        "Public",
+        "Student"
+      ],
+      "type": "PDF",
+      "status": "available",
+      "href": "know-your-numbers/",
+      "published": "2026-12-25",
+      "reviewed": "2026-12-25",
+      "keywords": [
+        "A1c",
+        "fasting glucose",
+        "cholesterol",
+        "ApoB",
+        "Lp(a)",
+        "blood pressure",
+        "MASLD",
+        "eGFR",
+        "uACR",
+        "waist",
+        "BMI",
+        "Filipino",
+        "tracker",
+        "download",
+        "free guide"
       ]
     },
     {
