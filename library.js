@@ -13,6 +13,9 @@
   const error = document.querySelector("#library-error");
   const clear = document.querySelector("#clear-filters");
   let resources = [];
+  let statusExplicit = false;
+  const priority = item => item.status !== "available" ? 2 : /^(PDF|Video|Evidence Brief)$/.test(item.type) ? 0 : 1;
+  const searchable = item => [item.title, item.summary, item.topic, item.type, ...(item.keywords || [])].join(" ").toLowerCase();
 
   const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, char => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
@@ -21,17 +24,18 @@
   function render() {
     const query = controls.search.value.trim().toLowerCase();
     const visible = resources.filter(item => {
-      const haystack = [item.title, item.summary, item.topic, item.type, ...(item.keywords || [])].join(" ").toLowerCase();
+      const haystack = searchable(item);
       return (!query || haystack.includes(query))
         && (!controls.topic.value || item.topic === controls.topic.value)
         && (!controls.audience.value || item.audiences.includes(controls.audience.value))
         && (!controls.type.value || item.type === controls.type.value)
         && (!controls.status.value || item.status === controls.status.value);
-    });
+    }).sort((a, b) => priority(a) - priority(b));
 
-    count.textContent = `${visible.length} of ${resources.length} resources shown`;
+    const availableCount = resources.filter(item => item.status === "available").length;
+    count.textContent = `${visible.length} of ${resources.length} resources shown · ${availableCount} available now`;
     if (!visible.length) {
-      grid.innerHTML = '<div class="empty-state"><h2>No matching resources</h2><p>Clear one or more filters and try again.</p></div>';
+      grid.innerHTML = '<div class="empty-state"><h2>No matching resources</h2><p>Try a different search or clear the filters. To see planned resources, choose All resources under Availability.</p></div>';
       return;
     }
 
@@ -59,9 +63,22 @@
       resources = Array.isArray(data.resources) ? data.resources : [];
       const topics = [...new Set(resources.map(item => item.topic))].sort();
       controls.topic.insertAdjacentHTML("beforeend", topics.map(topic => `<option>${escapeHTML(topic)}</option>`).join(""));
-      Object.values(controls).forEach(control => control.addEventListener("input", render));
+      controls.status.value = "available";
+      controls.status.addEventListener("input", () => { statusExplicit = true; render(); });
+      controls.search.addEventListener("input", () => {
+        if (!statusExplicit) controls.status.value = (controls.search.value.trim() || controls.topic.value || controls.audience.value || controls.type.value) ? "" : "available";
+        render();
+      });
+      for (const control of [controls.topic, controls.audience, controls.type]) {
+        control.addEventListener("input", () => {
+          if (!statusExplicit) controls.status.value = (controls.search.value.trim() || controls.topic.value || controls.audience.value || controls.type.value) ? "" : "available";
+          render();
+        });
+      }
       clear.addEventListener("click", () => {
         Object.values(controls).forEach(control => { control.value = ""; });
+        statusExplicit = false;
+        controls.status.value = "available";
         controls.search.focus();
         render();
       });
