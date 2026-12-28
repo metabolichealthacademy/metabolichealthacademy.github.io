@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "resources": [
     {
       "id": "mha-001",
@@ -76,17 +76,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-metabolic.html#mha-101",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "start here",
         "markers",
         "metabolic syndrome"
       ],
-      "preview_href": "mha-v2-metabolic.html#mha-101",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-102",
@@ -97,17 +96,16 @@
         "Public"
       ],
       "type": "PDF",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-metabolic.html#mha-102",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "handout",
         "download",
         "printable"
       ],
-      "preview_href": "mha-v2-metabolic.html#mha-102",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-103",
@@ -119,17 +117,16 @@
         "Student"
       ],
       "type": "Evidence Brief",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-metabolic.html#mha-103",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "advanced",
         "definitions",
         "evidence"
       ],
-      "preview_href": "mha-v2-metabolic.html#mha-103",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-111",
@@ -141,17 +138,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-metabolic.html#mha-111",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "insulin",
         "glucose",
         "risk"
       ],
-      "preview_href": "mha-v2-metabolic.html#mha-111",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-112",
@@ -183,17 +179,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-metabolic.html#mha-121",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "A1c",
         "glucose",
         "screening"
       ],
-      "preview_href": "mha-v2-metabolic.html#mha-121",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-122",
@@ -204,17 +199,16 @@
         "Public"
       ],
       "type": "PDF",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-metabolic.html#mha-122",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "questions",
         "appointment",
         "handout"
       ],
-      "preview_href": "mha-v2-metabolic.html#mha-122",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-131",
@@ -226,17 +220,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-metabolic.html#mha-131",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "diabetes",
         "blood sugar",
         "monitoring"
       ],
-      "preview_href": "mha-v2-metabolic.html#mha-131",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-141",
@@ -249,17 +242,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-cardiometabolic.html#mha-141",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "weight",
         "appetite",
         "chronic disease"
       ],
-      "preview_href": "mha-v2-cardiometabolic.html#mha-141",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-151",
@@ -272,18 +264,17 @@
         "Student"
       ],
       "type": "Evidence Brief",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-cardiometabolic.html#mha-151",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "medications",
         "obesity",
         "diabetes",
         "safety"
       ],
-      "preview_href": "mha-v2-cardiometabolic.html#mha-151",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-152",
@@ -351,17 +342,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-cardiometabolic.html#mha-171",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "blood pressure",
         "heart",
         "risk"
       ],
-      "preview_href": "mha-v2-cardiometabolic.html#mha-171",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-181",
@@ -373,17 +363,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-cardiometabolic.html#mha-181",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "cholesterol",
         "lipids",
         "heart"
       ],
-      "preview_href": "mha-v2-cardiometabolic.html#mha-181",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-191",
@@ -395,17 +384,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-cardiometabolic.html#mha-191",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "sleep",
         "OSA",
         "breathing"
       ],
-      "preview_href": "mha-v2-cardiometabolic.html#mha-191",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-201",
@@ -418,17 +406,16 @@
         "Student"
       ],
       "type": "Evidence Brief",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-wellbeing.html#mha-201",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "food",
         "diet",
         "patterns"
       ],
-      "preview_href": "mha-v2-wellbeing.html#mha-201",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-211",
@@ -461,10 +448,10 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-wellbeing.html#mha-231",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "PCOS",
         "PMOS",
@@ -472,8 +459,7 @@
         "women's health",
         "insulin resistance"
       ],
-      "preview_href": "mha-v2-wellbeing.html#mha-231",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-232",
@@ -485,17 +471,16 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-wellbeing.html#mha-232",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "menopause",
         "heart health",
         "women's health"
       ],
-      "preview_href": "mha-v2-wellbeing.html#mha-232",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-233",
@@ -507,18 +492,17 @@
         "Student"
       ],
       "type": "Article",
-      "status": "coming-soon",
-      "href": null,
+      "status": "available",
+      "href": "mha-v2-wellbeing.html#mha-233",
       "published": null,
-      "reviewed": null,
+      "reviewed": "2026-12-28",
       "keywords": [
         "lifespan",
         "aging",
         "strength",
         "prevention"
       ],
-      "preview_href": "mha-v2-wellbeing.html#mha-233",
-      "review_state": "pending-medical-review"
+      "review_state": "reviewed"
     },
     {
       "id": "mha-202",
