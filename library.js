@@ -41,7 +41,7 @@
       const available = item.status === "available";
       const preview = reviewPreview && !available && typeof item.preview_href === "string" && /^mha-v2-(metabolic|cardiometabolic|wellbeing)\.html#mha-\d{3}$/.test(item.preview_href);
       const action = preview ? `<a class="resource-action" href="${escapeHTML(item.preview_href)}">Review draft →</a>` : available && item.href
-        ? `<a class="resource-action" href="${escapeHTML(item.href)}">${item.type === "PDF" ? "Download PDF" : "Open resource"}<span aria-hidden="true"> →</span></a>`
+        ? `<a class="resource-action" href="${escapeHTML(item.href)}">${item.type === "PDF" && /\.pdf($|[?#])/i.test(item.href) ? "Download PDF" : "Open resource"}<span aria-hidden="true"> →</span></a>`
         : '<span class="resource-action resource-action-disabled" aria-disabled="true">In development</span>';
       return `<article class="resource-card">
         <div class="resource-card-top"><span class="status ${available ? "status-available" : "status-coming"}">${preview ? "Review copy" : available ? "Available" : "Coming soon"}</span><span class="resource-type">${escapeHTML(item.type)}</span></div>

@@ -26,6 +26,7 @@ jobs:
             curl --silent --fail http://127.0.0.1:8080/ >/dev/null && break
             sleep 1
           done
-          for page in index.html about.html conditions.html blog.html resources.html contact.html privacy.html terms.html disclaimer.html ai-disclaimer.html; do
+          for page in index.html about.html conditions.html blog.html resources.html contact.html privacy.html terms.html disclaimer.html ai-disclaimer.html retatrutide-guide/; do
             curl --silent --show-error --fail "http://127.0.0.1:8080/$page" >/dev/null
           done
+          curl --silent --show-error --fail --head "http://127.0.0.1:8080/downloads/MHA_Retatrutide_Guide_Dec2026.pdf" >/dev/null
